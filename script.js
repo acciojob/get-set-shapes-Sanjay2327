@@ -1,32 +1,73 @@
+// class Person {
+//     constructor(name, age) {
+//         this.name = name;
+//         this.age = age;
+//     }
+//     greet() {
+//         return `Hello, my name is ${this.name} , I am   ${this.age}   years old.`
+//     }
+// }
+
+// class Employee extends Person  {
+//     constructor(jobTitle) {
+//         super("Sanju" , "27")
+//         this.jobTitle = jobTitle;
+//     }
+//     namste(){
+//         return `Hello, my name is ${this.name} , I am   ${this.age}   years old. and i am working as a ${this.jobTitle}`
+
+//     }
+// }
+
+// Person.prototype.Employee = functi
+
+// console.log(Employee.__proto__.__proto__);
+// console.log(Person.__proto__.__proto__);
+// console.log(Person.prototype.__proto__);
+// console.log(Person.__proto__);
+
+
+
+// let person1 = new Person("Sanjay", "28")
+// console.log(person1.greet());
+// let employee1 = new Employee("WebDev")
+// console.log(employee1.namste());
+
+
 //complete this code
 class Rectangle {
-	constructor(width, height){
-		this.width = width;
-		this.height = height;
-	}
+    constructor(width, height) {
+        this.width = width;
+        this.height = height;
+    }
 
-	get width(){
-		return this.width;
-	}
+    get width() {
+        return this._width;
+    }
+    set width(value) {
+        this._width = value;
+    }
 
-	get height(){
-		return this.height;
-	}
-
-	getArea(){
-		console.log(this.width * this.height) ;
-	}
+    get height() {
+        return this._height;
+    }
+    set height(value) {
+        this._height = value;
+    }
+    getArea() {
+        console.log(this.width * this.height);
+    }
 }
 
 
 class Square extends Rectangle {
-	constructor(side){
-		this.side = side;
-	}
+    constructor(side) {
+        super(side , side)
+    }
 
-	get Perimeter(){
-		return 4 * this.side ;
-	}
+    get getPerimeter() {
+        4 * this.side;
+    }
 }
 
 // Creating a Rectangle instance
@@ -41,6 +82,8 @@ console.log(square.width); // Output: 7
 console.log(square.height); // Output: 7
 console.log(square.getArea()); // Output: 49
 console.log(square.getPerimeter()); // Output: 28
+
+
 
 // Do not change the code below this line
 window.Rectangle = Rectangle;
